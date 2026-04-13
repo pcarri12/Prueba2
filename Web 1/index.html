@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONNA | Salud Materna Integral</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific animations for this page */
+        .hero-title span {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-inner flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined menu-btn md-hidden">menu</span>
+                <a href="index.html" class="logo"><img src="assets/logo.png" alt="ONNA Logo" style="height: 45px; width: auto; vertical-align: middle;"></a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Inicio</a>
+                <a href="servicios.html" class="nav-link">Servicios</a>
+                <a href="equipo.html" class="nav-link">Especialistas</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </div>
+            <a href="contacto.html" class="btn btn-primary">Agenda tu cita</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="assets/Fachada.png" alt="Fachada Clínica ONNA">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container relative">
+                <div class="hero-content" data-reveal>
+                    <h1 class="font-headline hero-title">El arte de<br>acompañar.</h1>
+                    <p class="hero-subtitle">
+                        Descubre un espacio donde la medicina se encuentra con la calidez humana. Especialistas dedicados a tu bienestar integral en cada etapa de tu vida.
+                    </p>
+                    <div class="flex gap-4" style="margin-top: 3rem;">
+                        <a href="servicios.html" class="btn btn-primary">Nuestros Servicios</a>
+                        <a href="equipo.html" class="btn btn-secondary">Conoce al Equipo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="section bg-surface">
+            <div class="container grid md-grid-2 gap-8 items-center" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div class="position-relative" data-reveal>
+                    <div class="img-wrapper" style="transform: rotate(2deg); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-soft);">
+                        <img src="assets/philosophy.jpg" alt="Filosofía ONNA">
+                    </div>
+                    <div class="floating-quote" style="position: absolute; bottom: -2rem; right: -2rem; background: var(--color-surface-container-highest); padding: 2rem; border-radius: var(--radius-xl); max-width: 250px; box-shadow: var(--shadow-soft); transform: rotate(-3deg); border: 1px solid rgba(255,255,255,0.5);">
+                        <p class="font-headline italic" style="color: var(--color-primary); font-size: 1.25rem;">"El cuidado que nace del corazón."</p>
+                        <p style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.6; margin-top: 0.5rem;">Nuestra Filosofía</p>
+                    </div>
+                </div>
+                <div class="philosophy-text" data-reveal style="transition-delay: 0.2s;">
+                    <p style="text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-primary); font-weight: 600; font-size: 0.875rem; margin-bottom: 1rem;">Bienvenidos a ONNA</p>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem; font-size: 3.5rem;">La excelencia médica se viste de serenidad.</h2>
+                    <p style="color: var(--color-on-surface-variant); font-size: 1.125rem; font-weight: 300; margin-bottom: 2.5rem;">
+                        En ONNA entendemos que la salud femenina no es solo una serie de chequeos clínicos, es una narrativa vital. Hemos creado un ecosistema de cuidado donde el entorno físico y la calidez del equipo médico facilitan una experiencia de sanación y prevención sin precedentes.
+                    </p>
+                    <div class="grid gap-8" style="grid-template-cols: 1fr 1fr;">
+                        <div>
+                            <p class="font-headline" style="font-size: 2.5rem; color: var(--color-primary);">15+</p>
+                            <p style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-outline);">Años de Excelencia</p>
+                        </div>
+                        <div>
+                            <p class="font-headline" style="font-size: 2.5rem; color: var(--color-primary);">2k+</p>
+                            <p style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-outline);">Vidas Acompañadas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialties Section -->
+        <section class="section" style="background-color: var(--color-surface-container-low);">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 5rem;" data-reveal>
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Nuestras Especialidades</h2>
+                    <div style="height: 2px; width: 80px; background-color: var(--color-primary-container); margin: 0 auto;"></div>
+                </div>
+                
+                <div class="grid gap-8" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <!-- Ginecología -->
+                    <div class="card" data-reveal style="grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; min-height: 350px;">
+                        <div style="position: relative; z-index: 2;">
+                            <span class="material-symbols-outlined" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 1.5rem;">female</span>
+                            <h3 style="font-size: 2.5rem; margin-bottom: 1rem;">Ginecología Consciente</h3>
+                            <p style="color: var(--color-on-surface-variant); max-width: 400px;">Acompañamiento en todas las etapas hormonales, desde la primera regla hasta la menopausia.</p>
+                        </div>
+                        <img src="assets/ginecologia-bg.jpg" alt="Ginecología" style="position: absolute; right: 0; bottom: 0; width: 50%; height: 100%; object-fit: cover; opacity: 0.1; z-index: 1;">
+                        <a href="servicios.html" class="font-headline" style="color: var(--color-primary); font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2rem; display: flex; align-items: center; gap: 0.5rem;">
+                            Saber más <span class="material-symbols-outlined" style="font-size: 1rem;">north_east</span>
+                        </a>
+                    </div>
+
+                    <!-- Pediatría -->
+                    <div class="card" data-reveal style="background-color: var(--color-primary); color: white; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <span class="material-symbols-outlined" style="font-size: 3.5rem; color: var(--color-primary-container); margin-bottom: 1.5rem;">child_care</span>
+                            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Pediatría Integral</h3>
+                            <p style="opacity: 0.8; font-size: 0.875rem;">Cuidado respetuoso para el crecimiento más importante: el de tu bebé.</p>
+                        </div>
+                        <a href="servicios.html" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: white; display: flex; align-items: center; gap: 0.5rem; margin-top: 2rem;">
+                            Ver detalles <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="section">
+            <div class="container" data-reveal>
+                <div style="background-color: var(--color-surface-container); border-radius: 4rem; padding: 8rem 2rem; text-align: center; position: relative; overflow: hidden; border: 1px solid rgba(255,255,255,0.4); box-shadow: var(--shadow-soft);">
+                    <span class="material-symbols-outlined" style="font-size: 5rem; color: var(--color-primary); margin-bottom: 3rem; font-variation-settings: 'FILL' 1;">spa</span>
+                    <h2 class="font-headline" style="font-size: 4.5rem; margin-bottom: 4rem; line-height: 1.1; letter-spacing: -0.02em;">
+                        Tu bienestar no puede esperar más.<br>
+                        <span class="italic" style="color: var(--color-primary);">Empieza hoy tu camino con ONNA.</span>
+                    </h2>
+                    <div class="flex flex-wrap justify-between" style="max-width: 700px; margin: 0 auto; gap: 3rem; justify-content: center;">
+                        <div class="flex items-center gap-4" style="background: white; padding: 1.5rem 3rem; border-radius: 100px; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                            <span class="material-symbols-outlined" style="color: var(--color-primary);">phone_in_talk</span>
+                            <span style="font-weight: 600; letter-spacing: 0.1em;">+34 912 345 678</span>
+                        </div>
+                        <div class="flex items-center gap-4" style="background: white; padding: 1.5rem 3rem; border-radius: 100px; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                            <span class="material-symbols-outlined" style="color: var(--color-primary);">mail</span>
+                            <span style="font-weight: 600; letter-spacing: 0.1em;">hola@onna.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="footer-logo"><img src="assets/logo.png" alt="ONNA Logo" style="height: 60px; width: auto; margin-bottom: 1rem;"></div>
+                <p style="opacity: 0.6; font-size: 0.875rem; max-width: 300px; margin-bottom: 2rem;">Un espacio sagrado para la salud femenina. Medicina integral con un enfoque humano y editorial.</p>
+                <div class="flex gap-4">
+                    <span class="material-symbols-outlined">public</span>
+                    <span class="material-symbols-outlined">camera</span>
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                </div>
+            </div>
+            
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                    <h4 style="font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-primary); margin-bottom: 1.5rem;">Navegación</h4>
+                    <ul style="list-style: none; opacity: 0.6; font-size: 0.875rem; line-height: 2.2;">
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="equipo.html">Especialistas</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-primary); margin-bottom: 1.5rem;">Legal</h4>
+                    <ul style="list-style: none; opacity: 0.6; font-size: 0.875rem; line-height: 2.2;">
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 style="font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-primary); margin-bottom: 1.5rem;">Newsletter</h4>
+                <p style="opacity: 0.6; font-size: 0.75rem; margin-bottom: 1.5rem;">Recibe consejos de bienestar y noticias de nuestra clínica.</p>
+                <form class="flex" style="border-bottom: 1px solid rgba(108, 92, 74, 0.3); padding-bottom: 0.5rem;">
+                    <input type="email" placeholder="Tu email" style="background: transparent; border: none; outline: none; flex: 1; font-size: 0.875rem;">
+                    <button type="submit" style="background: transparent; border: none; cursor: pointer;">
+                        <span class="material-symbols-outlined">arrow_right_alt</span>
+                    </button>
+                    <div class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="container" style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid rgba(108, 92, 74, 0.1); text-align: center;">
+            <p style="opacity: 0.5; font-size: 0.75rem;">© 2024 ONNA Salud Materna. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

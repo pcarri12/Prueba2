@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Equipo | ONNA Salud Materna</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .doctor-card {
+            transition: var(--transition-weighted);
+        }
+        .doctor-card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body class="bg-surface">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-inner flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined menu-btn md-hidden">menu</span>
+                <a href="index.html" class="logo"><img src="assets/logo.png" alt="ONNA Logo" style="height: 45px; width: auto; vertical-align: middle;"></a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="servicios.html" class="nav-link">Servicios</a>
+                <a href="equipo.html" class="nav-link active">Especialistas</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </div>
+            <a href="contacto.html" class="btn btn-primary">Agenda tu cita</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 15vh;">
+        <!-- Header -->
+        <header class="text-center" style="margin-bottom: 8rem;" data-reveal>
+            <h1 class="font-headline" style="font-size: 4.5rem; margin-bottom: 2rem;">Manos expertas,<br>corazones dedicados.</h1>
+            <p style="font-size: 1.25rem; color: var(--color-on-surface-variant); max-width: 800px; margin: 0 auto; font-weight: 300;">
+                En ONNA, no solo somos especialistas. Somos un círculo de apoyo diseñado para acompañarte en la transición más importante de tu vida, fusionando medicina de vanguardia con una calidez humana que trasciende la consulta.
+            </p>
+        </header>
+
+        <!-- Team Grid -->
+        <section class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; margin-bottom: 10rem;">
+            <!-- Dra. Elena Valdivia -->
+            <div class="doctor-card cursor-pointer" data-reveal data-bio="Con más de 15 años de experiencia en medicina materno-fetal, Elena ha dedicado su carrera a transformar la experiencia del parto en un proceso consciente y respetuoso. Formada en centros internacionales de prestigio, su enfoque combina la precisión diagnóstica con una profunda empatía, asegurando que cada mujer se sienta escuchada y empoderada en su transición a la maternidad. Cree firmemente que cada nacimiento es una oportunidad única de transformación personal.">
+                <div style="aspect-ratio: 4/5; border-radius: var(--radius-xl); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-soft);">
+                    <img src="assets/equipo-elena.jpg" alt="Dra. Elena Valdivia" style="width: 100%; height: 100%; object-fit: cover; background: #eee;">
+                </div>
+                <h3 class="font-headline" style="font-size: 2rem; margin-bottom: 0.5rem;">Dra. Elena Valdivia</h3>
+                <p style="color: var(--color-primary); font-weight: 600; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; margin-bottom: 1rem;">Fundadora - Ginecología y Obstetricia</p>
+                <p style="font-size: 0.875rem; opacity: 0.7; font-weight: 300; margin-bottom: 1.5rem;">
+                    Especialista en medicina materno-fetal con una visión clara: devolverle a la mujer el protagonismo de su propio cuerpo.
+                </p>
+                <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border-bottom: 1px solid currentColor; color: var(--color-primary);">Ver Trayectoria</span>
+            </div>
+
+            <!-- Dr. Marcos Ríos -->
+            <div class="doctor-card cursor-pointer" data-reveal style="transition-delay: 0.1s;" data-bio="Especialista en neonatología integral, Marcos entiende que los primeros días de vida son sagrados. Su práctica se centra en el neurodesarrollo temprano y el apoyo a la lactancia materna, ofreciendo un seguimiento pediátrico que no solo vigila la salud física, sino que fomenta un vínculo afectivo sólido y saludable desde el primer contacto. Su compromiso es asegurar un inicio de vida armonioso para cada recién nacido.">
+                <div style="aspect-ratio: 4/5; border-radius: var(--radius-xl); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-soft);">
+                    <img src="assets/equipo-marcos.jpg" alt="Dr. Marcos Ríos" style="width: 100%; height: 100%; object-fit: cover; background: #eee;">
+                </div>
+                <h3 class="font-headline" style="font-size: 2rem; margin-bottom: 0.5rem;">Dr. Marcos Ríos</h3>
+                <p style="color: var(--color-primary); font-weight: 600; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; margin-bottom: 1rem;">Pediatría Neonatal</p>
+                <p style="font-size: 0.875rem; opacity: 0.7; font-weight: 300; margin-bottom: 1.5rem;">
+                    Dedicado al cuidado respetuoso del recién nacido, asegurando un inicio de vida armonioso y saludable.
+                </p>
+                <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border-bottom: 1px solid currentColor; color: var(--color-primary);">Ver Trayectoria</span>
+            </div>
+
+            <!-- Mtra. Lucía Sánz -->
+            <div class="doctor-card cursor-pointer" data-reveal style="transition-delay: 0.2s;" data-bio="Como pionera en psicología perinatal, Lucía acompaña el complejo viaje emocional del puerperio y la crianza temprana. Su metodología se basa en sostener espacios de diálogo seguro, ayudando a las familias a navegar los cambios de identidad y los desafíos mentales que conlleva la llegada de un nuevo miembro. Con una calidez humana inigualable, Lucía sostiene el espacio que cada madre necesita para redescubrirse.">
+                <div style="aspect-ratio: 4/5; border-radius: var(--radius-xl); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-soft);">
+                    <img src="assets/equipo-lucia.jpg" alt="Mtra. Lucía Sánz" style="width: 100%; height: 100%; object-fit: cover; background: #eee;">
+                </div>
+                <h3 class="font-headline" style="font-size: 2rem; margin-bottom: 0.5rem;">Mtra. Lucía Sánz</h3>
+                <p style="color: var(--color-primary); font-weight: 600; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; margin-bottom: 1rem;">Psicología Perinatal</p>
+                <p style="font-size: 0.875rem; opacity: 0.7; font-weight: 300; margin-bottom: 1.5rem;">
+                    Acompañamiento emocional durante el embarazo y el puerperio, sosteniendo el espacio que cada madre necesita.
+                </p>
+                <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border-bottom: 1px solid currentColor; color: var(--color-primary);">Ver Trayectoria</span>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="section" style="background-color: var(--color-surface-container); border-radius: 3rem; margin-bottom: 10rem;" data-reveal>
+            <div class="container" style="padding: 4rem; text-align: center;">
+                <p class="font-headline italic" style="font-size: 2.5rem; color: var(--color-primary); margin: 0 auto; max-width: 900px; line-height: 1.4;">
+                    "Creemos que el nacimiento no es solo un evento médico, sino una transformación sagrada. Cada profesional en ONNA ha sido seleccionado por su capacidad de escuchar el silencio."
+                </p>
+                <p style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-outline); margin-top: 3rem;">Nuestra Filosofía de Cuidado</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Shared) -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="footer-logo"><img src="assets/logo.png" alt="ONNA Logo" style="height: 60px; width: auto; margin-bottom: 1rem;"></div>
+                <p style="opacity: 0.6; font-size: 0.875rem; max-width: 300px; margin-bottom: 2rem;">Un espacio sagrado para la salud femenina. Medicina integral con un enfoque humano y editorial.</p>
+                <div class="flex gap-4">
+                    <span class="material-symbols-outlined">public</span>
+                    <span class="material-symbols-outlined">camera</span>
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                </div>
+            </div>
+            <!-- ... same footer ... -->
+        </div>
+    </footer>
+
+    <!-- Modal Container -->
+    <div class="modal-overlay" id="team-modal">
+        <div class="modal-content">
+            <div class="modal-close">
+                <span class="material-symbols-outlined">close</span>
+            </div>
+            <div class="modal-img">
+                <img id="modal-image" src="" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="modal-body">
+                <p id="modal-role" style="color: var(--color-primary); font-weight: 600; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; margin-bottom: 1rem;"></p>
+                <h2 id="modal-name" class="font-headline" style="font-size: 3rem; margin-bottom: 2rem;"></h2>
+                <div id="modal-bio" style="font-size: 1.125rem; line-height: 1.8; color: var(--color-on-surface-variant); font-weight: 300;"></div>
+                <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--color-surface-container);">
+                    <a href="contacto.html" class="btn btn-primary">Agendar cita con especialista</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

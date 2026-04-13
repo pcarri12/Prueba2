@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ONNA | Salud Materna Integral</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#e2d9c8",
+                        "surface-container": "#f6eddb",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-low": "#fcf3e1",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#f0e7d5",
+                        "secondary-fixed-dim": "#bfc7d2",
+                        "tertiary-container": "#a7a8a8",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#eae2d0",
+                        "surface-variant": "#eae2d0",
+                        "secondary-container": "#dbe3ef",
+                        "tertiary": "#5d5f5f",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#343024",
+                        "background": "#fff8f0",
+                        "inverse-on-surface": "#f9f0de",
+                        "on-secondary-fixed": "#141c24",
+                        "secondary": "#575f69",
+                        "on-background": "#1f1b10",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-tertiary-container": "#3c3d3e",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-surface": "#1f1b10",
+                        "on-primary-fixed": "#25190c",
+                        "on-primary-container": "#493b2b",
+                        "primary": "#6c5c4a",
+                        "inverse-primary": "#d8c3ae",
+                        "surface-tint": "#6c5c4a",
+                        "on-secondary-container": "#5d656f",
+                        "primary-container": "#b9a591",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "outline": "#7f756d",
+                        "on-surface-variant": "#4d453e",
+                        "primary-fixed-dim": "#d8c3ae",
+                        "secondary-fixed": "#dbe3ef",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#f5dfc9",
+                        "on-primary-fixed-variant": "#534434",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#3f4851",
+                        "surface-bright": "#fff8f0",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d0c4ba",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-gradient {
+            background: radial-gradient(circle at center, #6c5c4a 0%, #b9a591 100%);
+        }
+        .soft-shadow {
+            box-shadow: 0 20px 40px rgba(31, 27, 16, 0.06);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body leading-relaxed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fff8f0]/80 dark:bg-stone-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#6c5c4a] dark:text-[#b9a591]">menu</span>
+<span class="font-['Noto_Serif'] text-2xl font-light italic text-[#6c5c4a] dark:text-[#b9a591]">ONNA</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#6c5c4a] font-semibold border-b-2 border-[#6c5c4a] font-['Noto_Serif'] text-lg tracking-wide transition-colors duration-300" href="#">Inicio</a>
+<a class="text-[#1f1b10]/70 dark:text-stone-400 hover:text-[#6c5c4a] font-['Noto_Serif'] text-lg tracking-wide transition-colors duration-300" href="#">Servicios</a>
+<a class="text-[#1f1b10]/70 dark:text-stone-400 hover:text-[#6c5c4a] font-['Noto_Serif'] text-lg tracking-wide transition-colors duration-300" href="#">Especialistas</a>
+<a class="text-[#1f1b10]/70 dark:text-stone-400 hover:text-[#6c5c4a] font-['Noto_Serif'] text-lg tracking-wide transition-colors duration-300" href="#">Blog</a>
+</nav>
+<button class="bg-[#6c5c4a] text-white px-6 py-2 rounded-full font-label text-sm tracking-widest uppercase hover:scale-95 transition-transform">
+                Agenda tu cita
+            </button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center px-8 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Clínica ONNA" class="w-full h-full object-cover" data-alt="Modern high-end medical clinic exterior with minimalist stone architecture, warm evening lighting, and lush boutique landscaping in a serene environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC5r4pmBR-iGbxlnxznMQFhMkEjcRsDme3T5aJscpEoQWTL7pCTtNmZszSUzEPmCBKUgEdenor5iywEb4ZzMH5r2MYxHhvKRDa20a8bXuja5nJr9P6J6fG1f8eqU3PUKe6AoWKiQifkMkAWEq-yhQdAHPVecUqCCUsFI2xH21OLUUPSSkcLfY1tUbSVqFIU4_T3-_z894xNBMz9P1PdyawHKRZ6wEjxm1GF27YvQMw8VyRFB-MmX2H05PIHh888eh8fv6Nt80dDp4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#fff8f0] via-[#fff8f0]/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h1 class="font-headline text-5xl md:text-7xl font-light leading-tight text-on-surface mb-6">
+                    Acompañándote en cada etapa: <span class="italic">Salud integral con alma de mujer</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant font-light mb-10 max-w-lg leading-relaxed">
+                    Un refugio diseñado para el cuidado consciente, donde la medicina moderna se encuentra con la calidez humana en cada paso de tu maternidad y bienestar.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="editorial-gradient text-white px-8 py-4 rounded-full font-semibold soft-shadow hover:scale-105 transition-transform flex items-center justify-center gap-2 group">
+                        Reserva tu espacio
+                        <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<button class="bg-transparent border border-outline-variant/30 text-primary px-8 py-4 rounded-full font-semibold hover:bg-surface-container transition-colors">
+                        Conoce el centro
+                    </button>
+</div>
+</div>
+</section>
+<!-- Presentation Section -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden soft-shadow rotate-2">
+<img alt="Cuidados maternos" class="w-full h-full object-cover" data-alt="Tender close-up of a mother's hands gently cradling a newborn, soft natural light, warm neutral tones, high editorial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE1zfzBRxCe5LUxJgXppDs-lfru6Ahz11t2pDnYAsb5ckDTz_EWz164ixTrJTFCAzYD4fHuLftiaTZWZEo0Won1TFAlrh4IfF0Bd7bv1ZlE3D5HU1IkjvaNUourX9iFxRWCRzzO5H_FoM6QNe6LMJpuUsz6wnSiNnBbG6TQ8CWXRvhQkiZT65xOGdLuQHwtFyAlmyc_TqbkneXaKiRCCk90dptRM9r7vH7JJe2pYcJM38K5JjII9Q6tyEgSPv5DeqdB_vvcLo4BD0"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-64 aspect-square bg-surface-container-highest p-4 rounded-xl hidden lg:block -rotate-3 border border-white/50">
+<p class="font-headline italic text-primary text-xl mb-2">"El cuidado que nace del corazón."</p>
+<p class="font-label text-xs uppercase tracking-tighter opacity-60">Nuestra Filosofía</p>
+</div>
+</div>
+<div class="md:w-1/2 space-y-8">
+<span class="font-label text-primary uppercase tracking-[0.2em] text-sm font-semibold">Bienvenidos a ONNA</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface leading-tight">La excelencia médica se viste de serenidad.</h2>
+<p class="text-on-surface-variant font-light text-lg leading-relaxed">
+                        En ONNA entendemos que la salud femenina no es solo una serie de chequeos clínicos, es una narrativa vital. Hemos creado un ecosistema de cuidado donde el entorno físico y la calidez del equipo médico facilitan una experiencia de sanación y prevención sin precedentes.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<p class="font-headline text-3xl text-primary mb-1">15+</p>
+<p class="font-label text-xs uppercase tracking-widest text-outline">Años de Excelencia</p>
+</div>
+<div>
+<p class="font-headline text-3xl text-primary mb-1">2k+</p>
+<p class="font-label text-xs uppercase tracking-widest text-outline">Vidas Acompañadas</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialties Grid (Bento) -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl md:text-5xl mb-4">Nuestras Especialidades</h2>
+<div class="h-0.5 w-24 bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[280px]">
+<!-- Ginecología -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-10 flex flex-col justify-between group hover:bg-surface-container transition-colors duration-500 relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">female</span>
+<h3 class="font-headline text-3xl mb-4">Ginecología Consciente</h3>
+<p class="text-on-surface-variant max-w-sm">Acompañamiento en todas las etapas hormonales, desde la primera regla hasta la menopausia.</p>
+</div>
+<img alt="Consulta Ginecología" class="absolute right-0 bottom-0 w-1/2 h-full object-cover opacity-10 group-hover:opacity-20 transition-opacity" data-alt="Minimalist modern doctor's consultation room with wooden accents, fresh flowers, and soft sunlight filtering through sheer curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_jyfNqDOSVOHWgXFqf34Jdecvv1gQLfkZjuRF0nCppvJw456R2I00DDpAjD-gjjMN637PeyspAkJIWVhyhhF1Q-pKYcnplgJl2gW5X29aKhMCXhpw1PyLSGHHAxOnqcpIv11GXV-dRLl9j_ue-GKXfviQ5GGR7rh5oL9dmUcLkRhVpUXgDoz7VXKu0li2uqTiOD7C9GkR2R4uIRsLj0WaFDwS053Uk3gT4PFwgEEbJc6cIqyxiJkGNr_BzCFKKn1tklnPpMX271U"/>
+<a class="font-label text-sm uppercase font-bold tracking-widest text-primary flex items-center gap-2 mt-4" href="#">
+                            Saber más <span class="material-symbols-outlined text-sm">north_east</span>
+</a>
+</div>
+<!-- Pediatría -->
+<div class="bg-primary text-white rounded-xl p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6">child_care</span>
+<h3 class="font-headline text-2xl mb-4 text-primary-fixed">Pediatría Integral</h3>
+<p class="text-primary-fixed-dim/80 text-sm">Cuidado respetuoso para el crecimiento más importante: el de tu bebé.</p>
+</div>
+<a class="font-label text-xs uppercase font-bold tracking-widest flex items-center gap-2" href="#">
+                            Ver detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Fisioterapia -->
+<div class="bg-surface-container-highest rounded-xl p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6">self_care</span>
+<h3 class="font-headline text-2xl mb-4">Fisioterapia Pélvica</h3>
+<p class="text-on-surface-variant text-sm">Recuperación post-parto y fortalecimiento con técnicas de vanguardia.</p>
+</div>
+<a class="font-label text-xs uppercase font-bold tracking-widest text-primary flex items-center gap-2" href="#">
+                            Más info <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+</div>
+<!-- CTA Complementaria -->
+<div class="md:col-span-2 bg-gradient-to-br from-surface-container-high to-surface-container-low rounded-xl p-10 flex items-center justify-between group">
+<div class="max-w-md">
+<h3 class="font-headline text-2xl mb-4">¿No sabes qué especialista necesitas?</h3>
+<p class="text-on-surface-variant mb-6 italic">Te guiamos para encontrar el cuidado perfecto según tu momento actual.</p>
+<button class="bg-on-surface text-surface px-6 py-3 rounded-full font-label text-xs uppercase tracking-widest hover:opacity-90 transition-opacity">
+                                Consulta Diagnóstica
+                            </button>
+</div>
+<span class="material-symbols-outlined text-6xl text-primary opacity-20 group-hover:scale-110 transition-transform">health_metrics</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary CTA: The Floating "Contact" Leaf -->
+<section class="py-20 px-8 relative overflow-hidden">
+<div class="max-w-5xl mx-auto bg-surface-container-highest rounded-[2rem] p-12 md:p-20 text-center relative z-10 border border-white/40 shadow-xl backdrop-blur-sm">
+<span class="material-symbols-outlined text-5xl text-primary mb-8" style="font-variation-settings: 'FILL' 1;">spa</span>
+<h2 class="font-headline text-3xl md:text-5xl mb-8 leading-tight">Tu bienestar no puede esperar más.<br/><span class="italic text-primary">Empieza hoy tu camino con ONNA.</span></h2>
+<div class="flex flex-wrap justify-center gap-6">
+<div class="flex items-center gap-3 bg-surface-container-lowest px-6 py-3 rounded-full soft-shadow">
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+<span class="font-label text-sm">+34 912 345 678</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest px-6 py-3 rounded-full soft-shadow">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="font-label text-sm">hola@onna.com</span>
+</div>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-primary-container/20 rounded-full blur-[100px]"></div>
+<div class="absolute -bottom-20 -right-20 w-80 h-80 bg-surface-dim rounded-full blur-[120px]"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#e2d9c8] dark:bg-stone-950 w-full py-12 px-8">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+<div class="space-y-6">
+<span class="font-['Noto_Serif'] text-3xl font-medium text-[#6c5c4a]">ONNA</span>
+<p class="font-['Manrope'] text-sm tracking-tight text-[#1f1b10]/60 dark:text-stone-500 max-w-xs">
+                    Un espacio sagrado para la salud femenina. Medicina integral con un enfoque humano y editorial.
+                </p>
+<div class="flex gap-4">
+<a class="opacity-80 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[#6c5c4a]">public</span>
+</a>
+<a class="opacity-80 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[#6c5c4a]">camera</span>
+</a>
+<a class="opacity-80 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[#6c5c4a]">chat_bubble</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<h4 class="font-bold text-[#6c5c4a] font-['Manrope'] text-sm uppercase tracking-widest">Navegación</h4>
+<ul class="space-y-2 font-['Manrope'] text-sm text-[#1f1b10]/60">
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Servicios</a></li>
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Especialistas</a></li>
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Blog</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-[#6c5c4a] font-['Manrope'] text-sm uppercase tracking-widest">Legal</h4>
+<ul class="space-y-2 font-['Manrope'] text-sm text-[#1f1b10]/60">
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Privacidad</a></li>
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Términos</a></li>
+<li><a class="hover:underline decoration-[#b9a591] underline-offset-4" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold text-[#6c5c4a] font-['Manrope'] text-sm uppercase tracking-widest">Newsletter</h4>
+<p class="text-xs text-[#1f1b10]/60">Recibe consejos de bienestar y noticias de nuestra clínica.</p>
+<div class="flex border-b border-[#6c5c4a]/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-[#1f1b10]/30" placeholder="Tu email" type="email"/>
+<button class="material-symbols-outlined text-[#6c5c4a]">arrow_right_alt</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-[#6c5c4a]/10 text-center">
+<p class="font-['Manrope'] text-sm tracking-tight text-[#1f1b10]/60 dark:text-stone-500">
+                © 2024 ONNA Salud Materna. Todos los derechos reservados.
+            </p>
+</div>
+</footer>
+<!-- FAB Action (Mobile) -->
+<div class="md:hidden fixed bottom-8 right-8 z-40">
+<button class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center soft-shadow editorial-gradient">
+<span class="material-symbols-outlined">calendar_today</span>
+</button>
+</div>
+</body></html>
